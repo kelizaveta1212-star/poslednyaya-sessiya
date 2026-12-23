@@ -1,0 +1,725 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Последняя сессия</title>
+<style>@font-face{font-family:'Golos Text';font-weight:400;font-display:swap;src:url(fonts/golos-text-cyrillic-400.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Golos Text';font-weight:400;font-display:swap;src:url(fonts/golos-text-latin-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Golos Text';font-weight:500;font-display:swap;src:url(fonts/golos-text-cyrillic-500.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Golos Text';font-weight:500;font-display:swap;src:url(fonts/golos-text-latin-500.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Golos Text';font-weight:600;font-display:swap;src:url(fonts/golos-text-cyrillic-600.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Golos Text';font-weight:600;font-display:swap;src:url(fonts/golos-text-latin-600.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Oswald';font-weight:400;font-display:swap;src:url(fonts/oswald-cyrillic-400.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Oswald';font-weight:400;font-display:swap;src:url(fonts/oswald-latin-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Oswald';font-weight:500;font-display:swap;src:url(fonts/oswald-cyrillic-500.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Oswald';font-weight:500;font-display:swap;src:url(fonts/oswald-latin-500.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Oswald';font-weight:600;font-display:swap;src:url(fonts/oswald-cyrillic-600.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Oswald';font-weight:600;font-display:swap;src:url(fonts/oswald-latin-600.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Rubik Wet Paint';font-weight:400;font-display:swap;src:url(fonts/rubik-wet-paint-cyrillic-400.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Rubik Wet Paint';font-weight:400;font-display:swap;src:url(fonts/rubik-wet-paint-latin-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+<style>
+/* Концепция: тёмная игровая сцена на всю ширину, интерфейс как приборная панель в углу.
+   Хвост приближается по краю кадра, вопросы открываются поверх сцены. */
+:root{
+  --bg:#0A0908; --panel:#15110F; --line:#2E2622; --fg:#E9E1D0; --muted:#A79C8B;
+  --blood:#E5513A; --blood-strong:#B8321F; --ok:#8FD16A; --warn:#E8C547;
+  --f-display:'Rubik Wet Paint','Oswald',Impact,sans-serif;
+  --f-label:'Oswald','Arial Narrow',Arial,sans-serif;
+  --f-body:'Golos Text',Arial,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{background:var(--bg)}
+body{margin:0;color:var(--fg);font-family:var(--f-body);font-size:17px;line-height:1.5}
+#app{min-height:100%;padding-block:16px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:1280px;margin-inline:auto}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--warn);outline-offset:3px}
+.eyebrow{font-family:var(--f-label);font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--blood)}
+.btn{background:var(--blood-strong);color:#fff;border:0;border-radius:4px;padding:14px 26px;font-family:var(--f-label);font-size:18px;letter-spacing:.08em;text-transform:uppercase}
+.btn:hover{background:#cf3b26}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--fg)}
+.btn.ghost:hover{border-color:var(--muted)}
+.btn[disabled]{opacity:.45;cursor:default}
+.screen[hidden]{display:none}
+
+/* Заставка */
+#title{position:relative;min-height:calc(100vh - 32px);display:flex;align-items:center;overflow:hidden;border-radius:6px;background:#0A0908}
+#title .bg{position:absolute;inset:0;background:url(img/city.jpg) right center/cover no-repeat;opacity:.9}
+#title .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0A0908 8%,rgba(10,9,8,.78) 45%,rgba(10,9,8,.1) 100%),linear-gradient(0deg,#0A0908 0%,transparent 35%)}
+#title .in{position:relative;display:flex;flex-direction:column;gap:22px;padding:clamp(20px,5vw,64px);max-width:720px}
+#title h1{font-family:var(--f-display);font-weight:400;font-size:clamp(52px,9vw,112px);line-height:1;margin:0;text-wrap:balance}
+#title p{margin:0;color:#CFC6B4;font-size:19px;max-width:52ch}
+.opts{display:flex;flex-direction:column;gap:10px;margin:4px 0}
+.opts label{display:flex;gap:12px;align-items:center;font-size:16px;color:var(--fg);cursor:pointer}
+.opts input{width:20px;height:20px;accent-color:var(--blood-strong)}
+.opts small{color:var(--muted)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;font-family:var(--f-label);letter-spacing:.06em;color:var(--muted);font-size:15px;text-transform:uppercase}
+
+/* Интро и концовка */
+.card{max-width:720px;margin:6vh auto;padding:clamp(20px,4vw,44px);background:var(--panel);border:1px solid var(--line);border-radius:6px;display:flex;flex-direction:column;gap:20px}
+.card h2{font-family:var(--f-label);font-weight:500;font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0;text-transform:uppercase;text-wrap:balance}
+.card p{margin:0;color:#CFC6B4;font-size:19px}
+#exit .card{border-color:#3f6a2c}
+#exit h2{color:var(--ok)}
+#exit{background:linear-gradient(rgba(10,9,8,.72),rgba(10,9,8,.9)),url(img/ruins.jpg) center/cover;border-radius:6px;min-height:calc(100vh - 32px);display:flex;align-items:center}
+#exit .card{margin:auto}
+
+/* HUD */
+.hud{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding:12px 14px;background:var(--panel);border:1px solid var(--line);border-radius:6px;margin-bottom:12px}
+.hud .room{display:flex;flex-direction:column;min-width:150px;flex:1}
+.hud .room small{font-family:var(--f-label);letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:var(--blood)}
+.hud .room strong{font-family:var(--f-label);font-weight:500;font-size:22px;letter-spacing:.03em}
+.m{display:flex;flex-direction:column;gap:4px;min-width:96px}
+.m label{font-family:var(--f-label);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.m b{font-family:var(--f-label);font-size:22px;font-weight:500;font-variant-numeric:tabular-nums}
+.m b.low{color:var(--blood)}
+.bar{height:10px;width:130px;background:#241d19;border-radius:5px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ok);width:100%;transition:width .5s,background .5s}
+.pips{display:flex;gap:4px}
+.pips i{width:20px;height:10px;border-radius:2px;background:#241d19;transition:background .4s}
+.pips i.on{background:var(--warn)} .pips i.on.hot{background:var(--blood)}
+.m small{font-size:13px;color:var(--muted);min-height:1.2em}
+.hud .btn{padding:8px 14px;font-size:14px}
+
+/* Сцена */
+.stage{display:flex;justify-content:center}
+.scene{position:relative;width:100%;max-width:calc(64vh * var(--ar));aspect-ratio:var(--ar);background:#000;overflow:hidden;border:1px solid var(--line);border-radius:4px;--fear:0}
+.scene>img.bgimg{position:absolute;inset:0;width:100%;height:100%;display:block;max-width:none;animation:fadein .9s both}
+.scene.low>img.bgimg{filter:saturate(.55) contrast(1.1)}
+.scene .vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent calc(60% - var(--fear)*30%),rgba(0,0,0,calc(.45 + var(--fear)*.45)) 100%)}
+.scene .pulse{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 50%,rgba(150,10,5,.55));opacity:0}
+.scene.hot .pulse{animation:throb 1.6s ease-in-out infinite}
+.scene .flick{position:absolute;inset:0;pointer-events:none;background:#000;opacity:0;animation:flick 7s infinite}
+.scene .flash{position:absolute;inset:0;pointer-events:none;background:#8a0f08;opacity:0}
+.scene.hit .flash{animation:hit .6s}
+.scene.hit{animation:shake .45s}
+.tail{position:absolute;bottom:0;right:8%;height:80%;width:auto;pointer-events:none;opacity:0;transform-origin:bottom center;transition:opacity 1.2s,transform 1.2s;filter:drop-shadow(0 0 14px rgba(229,81,58,.5))}
+.tail.s2{opacity:.35;transform:scale(.45) translateX(-30%)}
+.tail.s3{opacity:.6;transform:scale(.7) translateX(-10%)}
+.tail.s4{opacity:.9;transform:scale(1.02)}
+.tail.s5{opacity:1;transform:scale(1.5)}
+.hs{position:absolute;transform:translate(-50%,-50%);width:clamp(40px,5.2vw,60px);aspect-ratio:1;border-radius:50%;border:2px solid rgba(233,225,208,.85);background:rgba(233,225,208,.1);padding:0;animation:ring 2.2s infinite}
+.hs::after{content:"";position:absolute;inset:36%;border-radius:50%;background:rgba(233,225,208,.9)}
+.hs.lock{border-color:var(--blood);background:rgba(229,81,58,.14)}
+.hs.lock::after{background:var(--blood)}
+.hs.done{border-color:var(--ok);background:rgba(143,209,106,.12);animation:none}
+.hs.done::after{background:var(--ok)}
+.hs.seen{opacity:.5;animation:none}
+.hs .tip{position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);white-space:nowrap;background:rgba(10,9,8,.92);border:1px solid var(--line);padding:4px 10px;border-radius:3px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .15s}
+.hs:hover .tip,.hs:focus-visible .tip{opacity:1}
+.caption{margin:12px auto 0;max-width:calc(64vh * var(--ar));min-height:3.2em;padding:12px 16px;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--blood);border-radius:3px;font-size:18px}
+.actions{display:flex;justify-content:center;margin-top:14px;min-height:52px}
+.hint-row{display:flex;justify-content:center;gap:10px;margin-top:6px;font-size:14px;color:var(--muted)}
+
+/* Диалоги */
+.overlay{position:fixed;inset:0;z-index:20;background:rgba(5,4,3,.84);display:grid;place-items:center;padding:16px;overflow:auto}
+.overlay[hidden]{display:none}
+.dlg{width:100%;max-width:680px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:clamp(18px,3vw,32px);display:flex;flex-direction:column;gap:18px}
+.dlg h3{margin:0;font-size:clamp(20px,3vw,26px);line-height:1.3;font-weight:500;text-wrap:balance}
+.dlg .row{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.choices{display:grid;gap:10px}
+.opt{text-align:left;padding:14px 16px;background:#1c1613;border:1px solid var(--line);border-radius:4px;font-size:18px;display:flex;gap:14px;align-items:center}
+.opt:hover:not([disabled]){border-color:var(--muted)}
+.opt b{font-family:var(--f-label);color:var(--muted);font-weight:500;width:1.2em}
+.opt[hidden]{display:none}
+.opt.right{border-color:var(--ok);background:#16200f}
+.opt.wrong{border-color:var(--blood);background:#24120f}
+.codewrap{display:flex;flex-direction:column;gap:12px;align-items:center}
+.display{font-family:var(--f-label);font-size:44px;letter-spacing:.4em;min-width:6ch;text-align:center;padding:8px 18px;background:#050403;border:1px solid var(--line);border-radius:4px;min-height:66px;color:var(--ok);font-variant-numeric:tabular-nums}
+.pad{display:grid;grid-template-columns:repeat(3,72px);gap:8px}
+.pad button{height:56px;background:#1c1613;border:1px solid var(--line);border-radius:4px;font-family:var(--f-label);font-size:24px}
+.pad button:hover{border-color:var(--muted)}
+.pad .ok{background:var(--blood-strong);border-color:var(--blood-strong);color:#fff}
+.sqlbox{display:flex;flex-direction:column;gap:6px}
+.sqlbox button{text-align:left;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:18px;padding:10px 14px;background:#050403;border:1px solid var(--line);border-radius:4px;color:#D9E6C8}
+.sqlbox button:hover:not([disabled]){border-color:var(--muted)}
+.seq{display:flex;flex-wrap:wrap;gap:8px;min-height:48px;padding:10px;background:#050403;border:1px dashed var(--line);border-radius:4px}
+.seq span{background:#1c1613;border:1px solid var(--line);padding:6px 12px;border-radius:3px;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{padding:10px 14px;background:#1c1613;border:1px solid var(--line);border-radius:4px;font-size:17px}
+.chips button:hover:not([disabled]){border-color:var(--muted)}
+.locked{pointer-events:none}
+.hinttext{padding:10px 14px;border-left:3px solid var(--warn);background:#1c1810;color:#E8DDB4;font-size:16px}
+.result{padding:14px 16px;border-radius:4px;display:flex;flex-direction:column;gap:6px}
+.result.good{background:#16200f;border:1px solid #3f6a2c}
+.result.bad{background:#24120f;border:1px solid #7a2a20}
+.result strong{font-family:var(--f-label);letter-spacing:.08em;text-transform:uppercase;font-weight:500;font-size:18px}
+.result.good strong{color:var(--ok)} .result.bad strong{color:var(--blood)}
+.result p{margin:0;font-size:17px;color:#D8CFBD}
+
+/* Хвост догнал */
+#caught{background:#120403;z-index:30;overflow:hidden}
+#caught .face{position:absolute;inset:0;background:url(img/corridor.jpg) center/cover;filter:saturate(1.4) brightness(.55) contrast(1.2) sepia(.5) hue-rotate(-30deg);animation:jump 1.4s both}
+#caught .face::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 25%,rgba(120,5,0,.8))}
+#caught .msg{position:relative;text-align:center;display:flex;flex-direction:column;gap:18px;align-items:center;padding:20px;animation:fadein 1.2s .8s both}
+#caught h2{font-family:var(--f-display);font-weight:400;font-size:clamp(48px,10vw,110px);line-height:1;margin:0;color:#F2E8D8;text-shadow:0 0 30px #b00}
+#caught p{margin:0;font-size:20px;max-width:42ch;color:#EBDDCB}
+
+/* Зачётка */
+#report .card{max-width:820px}
+table{width:100%;border-collapse:collapse;font-size:18px}
+th{font-family:var(--f-label);font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:14px;color:var(--muted);text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+td{padding:12px 10px;border-bottom:1px solid var(--line)}
+td.st{font-weight:600}
+.st.ok{color:var(--ok)} .st.mid{color:var(--warn)} .st.bad{color:var(--blood)}
+.tablewrap{overflow-x:auto}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px;color:var(--muted);font-size:16px}
+.stats b{color:var(--fg);font-variant-numeric:tabular-nums}
+.btnrow{display:flex;flex-wrap:wrap;gap:12px}
+
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes ring{0%,100%{box-shadow:0 0 0 0 rgba(233,225,208,.5)}50%{box-shadow:0 0 0 12px rgba(233,225,208,0)}}
+@keyframes flick{0%,86%,100%{opacity:0}87%{opacity:.5}88%{opacity:0}90%{opacity:.35}92%{opacity:0}}
+@keyframes throb{0%,100%{opacity:.1}50%{opacity:.7}}
+@keyframes hit{0%{opacity:.75}100%{opacity:0}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(7px)}60%{transform:translateX(-5px)}80%{transform:translateX(4px)}}
+@keyframes jump{0%{transform:scale(1.9);opacity:0}15%{opacity:1}100%{transform:scale(1.05)}}
+@media (prefers-reduced-motion:reduce){
+  .scene .flick,.scene.hot .pulse,.hs,.scene.hit,#caught .face,#caught .msg,.scene>img.bgimg{animation:none}
+  .scene.hot .pulse{opacity:.3}
+  #caught .msg{opacity:1}
+  .tail,.bar i{transition:none}
+}
+@media (max-width:560px){
+  .hud{gap:10px 16px}
+  .bar{width:100px}
+  .display{font-size:36px}
+}
+</style>
+
+<div id="app">
+
+<section id="title" class="screen">
+  <div class="bg"></div>
+  <div class="in">
+    <span class="eyebrow">Учебная хоррор-игра · Финуниверситет · кликабельный прототип</span>
+    <h1>Последняя сессия</h1>
+    <p>Ты заперт в Финашке. Двери открываются только правильными ответами на вопросы, которые будут на экзамене.</p>
+    <div class="opts">
+      <label><input type="checkbox" id="optSound" checked> Звук и музыка</label>
+      <label><input type="checkbox" id="optSoft"> Мягкий режим <small>без погони Хвоста, только таймер</small></label>
+      <label><input type="checkbox" id="optDemo"> Демо-режим <small>таймер идёт в 10 раз быстрее</small></label>
+    </div>
+    <div><button class="btn" id="btnStart">Начать игру</button></div>
+    <div class="facts"><span>5 комнат</span><span>12 вопросов</span><span>4 вида головоломок</span><span>30 минут</span></div>
+  </div>
+</section>
+
+<section id="intro" class="screen" hidden>
+  <div class="card">
+    <span class="eyebrow">Ночь перед сессией</span>
+    <h2>Ты уснул над конспектами</h2>
+    <p>Проснулся в Финашке, а в здании никого. Свет мигает, двери заперты. На стене нацарапано: выход открывается только тем, кто знает ответ.</p>
+    <p>Нажимай на светящиеся предметы. Верный ответ отгоняет Хвоста, ошибка подпускает его ближе. Ты можешь использовать подсказки, но их мало. До рассвета 30 минут.</p>
+    <div><button class="btn" id="btnLight">Включить фонарик</button></div>
+  </div>
+</section>
+
+<section id="game" class="screen" hidden>
+  <header class="hud">
+    <div class="room"><small id="roomSub"></small><strong id="roomName"></strong></div>
+    <div class="m"><label>До рассвета</label><b id="clock">30:00</b></div>
+    <div class="m"><label>Рассудок</label><div class="bar" role="img" aria-label="Рассудок"><i id="sanBar"></i></div><small id="sanTxt"></small></div>
+    <div class="m"><label>Хвост</label><div class="pips" id="pips"><i></i><i></i><i></i><i></i><i></i></div><small id="tailTxt"></small></div>
+    <div class="m"><label>Подсказки</label><b id="hintCnt">2</b></div>
+    <button class="btn ghost" id="muteBtn" aria-pressed="false">Звук: вкл</button>
+  </header>
+  <div class="stage">
+    <div class="scene" id="scene">
+      <img class="bgimg" id="bgimg" alt="">
+      <div class="flick"></div>
+      <svg class="tail" id="tail" viewBox="0 0 300 620" aria-hidden="true">
+        <defs><filter id="eg" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+        <g fill="#050302" stroke="#050302" stroke-linecap="round">
+          <path d="M95 150 Q150 120 205 150 L195 380 Q150 420 105 380 Z" stroke="none"/>
+          <ellipse cx="150" cy="72" rx="34" ry="50" stroke="none"/>
+          <rect x="138" y="112" width="24" height="40" stroke="none"/>
+          <path d="M98 158 C50 230 30 380 40 520" fill="none" stroke-width="16"/>
+          <path d="M202 158 C250 230 270 380 260 520" fill="none" stroke-width="16"/>
+          <path d="M40 520 L20 600 M40 520 L38 612 M40 520 L58 596 M260 520 L280 600 M260 520 L262 612 M260 520 L242 596" fill="none" stroke-width="5"/>
+          <path d="M125 380 L118 610 M175 380 L182 610" fill="none" stroke-width="20"/>
+        </g>
+        <ellipse cx="136" cy="74" rx="10" ry="4" fill="#ff4a33" filter="url(#eg)"/>
+        <ellipse cx="164" cy="74" rx="10" ry="4" fill="#ff4a33" filter="url(#eg)"/>
+        <path d="M126 76 L145 70 L144 78 Z M174 76 L155 70 L156 78 Z" fill="#ff8a6a"/>
+      </svg>
+      <div class="vig"></div>
+      <div class="pulse"></div>
+      <div class="flash"></div>
+      <div id="hsLayer"></div>
+    </div>
+  </div>
+  <div class="caption" id="caption" aria-live="polite"></div>
+  <div class="actions"><button class="btn" id="btnNext" hidden></button></div>
+  <div class="hint-row"><span id="progress"></span></div>
+</section>
+
+<section id="exit" class="screen" hidden>
+  <div class="card">
+    <span class="eyebrow">Деканат пройден</span>
+    <h2>Дверь выхода открыта</h2>
+    <p>Замок щёлкает в последний раз. За дверью холодный воздух и рассвет. Хвост остаётся в здании, а ты выходишь на улицу.</p>
+    <div><button class="btn" id="btnLeave">Выйти из Финашки</button></div>
+  </div>
+</section>
+
+<section id="report" class="screen" hidden>
+  <div class="card">
+    <span class="eyebrow">Личная зачётка</span>
+    <h2 id="repTitle"></h2>
+    <p id="repText"></p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Тема</th><th>Верно</th><th>Статус</th></tr></thead>
+        <tbody id="repBody"></tbody>
+      </table>
+    </div>
+    <div class="stats" id="repStats"></div>
+    <p id="repAdvice"></p>
+    <div class="btnrow"><button class="btn" id="btnAgain">Сыграть ещё раз</button><button class="btn ghost" id="btnHome">На главный экран</button></div>
+  </div>
+</section>
+
+<div class="overlay" id="caught" hidden role="alertdialog" aria-modal="true" aria-labelledby="caughtTitle">
+  <div class="face"></div>
+  <div class="msg">
+    <h2 id="caughtTitle">Хвост догнал</h2>
+    <p id="caughtWhy"></p>
+    <button class="btn" id="btnRetry">Вернуться в комнату</button>
+  </div>
+</div>
+
+<div class="overlay" id="qdlg" hidden role="dialog" aria-modal="true" aria-labelledby="qtext">
+  <div class="dlg">
+    <div class="row"><span class="eyebrow" id="qtopic"></span><span class="eyebrow" id="qnum" style="color:var(--muted)"></span></div>
+    <h3 id="qtext"></h3>
+    <div id="qbody"></div>
+    <div id="qhint" class="hinttext" hidden></div>
+    <div id="qres"></div>
+    <div class="row">
+      <button class="btn ghost" id="qhintBtn">Подсказка</button>
+      <button class="btn" id="qnext" hidden>Дальше</button>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<script>
+(function(){
+'use strict';
+var $=function(s){return document.querySelector(s)};
+function el(tag,props){
+  var e=document.createElement(tag);props=props||{};
+  Object.keys(props).forEach(function(k){var v=props[k];
+    if(k==='class')e.className=v;else if(k==='text')e.textContent=v;
+    else if(k.indexOf('on')===0)e.addEventListener(k.slice(2),v);
+    else if(v===true)e.setAttribute(k,'');else if(v!==false&&v!=null)e.setAttribute(k,v);});
+  for(var i=2;i<arguments.length;i++){var c=arguments[i];if(c==null)continue;
+    (Array.isArray(c)?c:[c]).forEach(function(x){e.append(x)});}
+  return e;
+}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+
+/* ===== Данные игры ===== */
+var ROOMS=[
+{name:'Гардероб',sub:'Пролог',img:'img/locker.jpg',ar:2.231,
+ intro:'Ты просыпаешься в гардеробе Финашки. Фонарик мигает. На шкафчике кодовый замок. Нажимай на светящиеся предметы.',
+ next:'Выйти из гардероба',
+ spots:[
+  {id:'flash',x:41,y:72,label:'Фонарик',type:'hint',text:'Фонарик ещё работает. Рядом блокнот: «Подсказка даёт ещё один шанс». Ты берёшь +1 подсказку.'},
+  {id:'pillar',x:50,y:36,label:'Надпись на колонне',type:'lore',text:'Нацарапано: «Хвост не любит верных ответов. Он идёт за ошибками».'},
+  {id:'lock',x:73,y:44,label:'Шкафчик с кодовым замком',type:'lock'}],
+ questions:[
+  {tutorial:true,t:'code',topic:'Обучение',q:'Производная функции x² равна 2x. Введи значение производной f(x)=x² в точке x=3.',a:'6',hint:'Подставь x=3 в формулу 2x.',exp:'f′(x)=2x, значит f′(3)=6. В игре так же: вводи код цифрами и жми OK.'}]},
+{name:'Поточная аудитория',sub:'Математический анализ',img:'img/window.jpg',ar:1.676,
+ intro:'Поточная аудитория. Парты перевёрнуты, окно закрыто кодовым замком. В коридоре шаркают шаги.',
+ next:'Идти в библиотеку',
+ spots:[
+  {id:'chair',x:10,y:68,label:'Сломанный стул',type:'lore',text:'Под стулом студенческий билет без фотографии. Имя стёрто.'},
+  {id:'note',x:60,y:80,label:'Тетрадь на полу',type:'lore',text:'В тетради одна строчка, много раз подряд: «Не оборачивайся».'},
+  {id:'lock',x:57,y:33,label:'Окно с кодовым замком',type:'lock'}],
+ questions:[
+  {t:'choice',topic:'Математический анализ',q:'Чему равен предел sin(x)/x при x → 0?',opts:['0','1','∞','Предел не существует'],a:1,hint:'Это первый замечательный предел.',exp:'Первый замечательный предел: sin(x)/x стремится к 1 при x → 0.'},
+  {t:'code',topic:'Математический анализ',q:'Найди значение производной функции f(x)=x³ в точке x=2.',a:'12',hint:'Производная x³ равна 3x².',exp:'f′(x)=3x², значит f′(2)=3·4=12.'},
+  {t:'choice',topic:'Математический анализ',q:'Чему равен неопределённый интеграл ∫2x dx?',opts:['x² + C','2x² + C','x + C','2 + C'],a:0,hint:'Какая функция при дифференцировании даёт 2x?',exp:'Производная x² равна 2x, поэтому ∫2x dx = x² + C.'}]},
+{name:'Библиотека',sub:'Экономическая теория',img:'img/room.jpg',ar:1.607,
+ intro:'Библиотека. Керосиновая лампа ещё горит. На столе карта, под ней сейф с кодом.',
+ next:'Идти в компьютерный класс',
+ spots:[
+  {id:'window',x:48,y:34,label:'Окно',type:'lore',text:'В ветвях за стеклом кто-то стоит и не двигается. Ты решаешь не смотреть.'},
+  {id:'lamp',x:72,y:57,label:'Керосиновая лампа',type:'hint',text:'В лампе ещё есть масло. Под ней записка с советом. Ты берёшь +1 подсказку.'},
+  {id:'lock',x:62,y:85,label:'Карта и сейф',type:'lock'}],
+ questions:[
+  {t:'code',topic:'Экономическая теория',q:'Цена выросла на 10%, спрос упал на 20%. Чему равен модуль эластичности спроса по цене?',a:'2',hint:'Проценты изменения спроса делят на проценты изменения цены.',exp:'|−20% / 10%| = 2. Спрос эластичен: он меняется сильнее цены.'},
+  {t:'choice',topic:'Экономическая теория',q:'Что произойдёт с равновесной ценой, если спрос вырастет, а предложение не изменится?',opts:['Вырастет','Снизится','Не изменится','Станет равна нулю'],a:0,hint:'Кривая спроса сдвигается вправо.',exp:'Спрос вырос, предложение прежнее, поэтому равновесная цена растёт.'},
+  {t:'choice',topic:'Экономическая теория',q:'Как называется рынок с единственным продавцом?',opts:['Монополия','Олигополия','Совершенная конкуренция','Монополистическая конкуренция'],a:0,hint:'Слово начинается с «моно».',exp:'Один продавец без близких заменителей — это монополия.'}]},
+{name:'Компьютерный класс',sub:'Базы данных и ИС',img:'img/red.jpg',ar:1.676,
+ intro:'Компьютерный класс залит красным аварийным светом. На терминале мигает запрос. Силуэты у входа не двигаются.',
+ next:'Идти в деканат',
+ spots:[
+  {id:'box',x:15,y:62,label:'Аварийный ящик',type:'hint',text:'В ящике батарейки и листок с пометкой «берегите ответы». Ты берёшь +1 подсказку.'},
+  {id:'sil',x:55,y:40,label:'Силуэт студента',type:'lore',text:'Он стоит спиной и держит телефон. Экран давно не светится.'},
+  {id:'big',x:86,y:38,label:'Высокий силуэт',type:'scare',text:'Это не студент. Он слишком высокий. Ты отводишь взгляд, сердце колотится.'},
+  {id:'lock',x:68,y:57,label:'Аварийный терминал',type:'lock'}],
+ questions:[
+  {t:'err',topic:'Базы данных',q:'В запросе на экране есть ошибка. Нажми на строку с ошибкой.',lines:['SELECT name, grade','FORM students','WHERE grade > 4','ORDER BY name;'],a:1,hint:'Проверь ключевые слова SQL по одному.',exp:'Правильно писать FROM, а не FORM.'},
+  {t:'choice',topic:'Базы данных',q:'Какой ключ однозначно идентифицирует запись в таблице?',opts:['Первичный ключ','Внешний ключ','Индекс','Представление'],a:0,hint:'Он не повторяется ни у одной строки.',exp:'Первичный ключ уникален для каждой строки таблицы.'},
+  {t:'order',topic:'Базы данных',q:'Расставь этапы жизненного цикла информационной системы по порядку.',items:['Анализ требований','Проектирование','Разработка','Тестирование','Внедрение'],hint:'Сначала выясняют, что нужно заказчику.',exp:'Порядок: анализ требований, проектирование, разработка, тестирование, внедрение.'}]},
+{name:'Деканат',sub:'Финальный экзамен',img:'img/teddy.jpg',ar:1.342,
+ intro:'Деканат. Последняя дверь. Здесь итоговый экзамен по всем темам.',
+ next:'Открыть дверь выхода',
+ spots:[
+  {id:'wall',x:73,y:28,label:'Надпись на стене',type:'lore',text:'«Ты не один». Буквы выведены мелом, и мел ещё не высох.'},
+  {id:'bear',x:87,y:68,label:'Плюшевый медведь',type:'hint',text:'Под мишкой записка: «Береги последнюю подсказку». Ты берёшь +1 подсказку.'},
+  {id:'lock',x:35,y:52,label:'Дверь деканата',type:'lock'}],
+ questions:[
+  {t:'choice',topic:'Базы данных',q:'Какая функция SQL считает количество строк?',opts:['COUNT','SUM','AVG','TOTAL'],a:0,hint:'Английское слово «считать».',exp:'COUNT возвращает число строк. SUM складывает значения, AVG считает среднее.'},
+  {t:'code',topic:'Математический анализ',q:'Функция f(x)=5x². Найди f′(2).',a:'20',hint:'Производная 5x² равна 10x.',exp:'f′(x)=10x, значит f′(2)=20.'},
+  {t:'choice',topic:'Экономическая теория',q:'Спрос эластичен. Как изменится выручка при снижении цены?',opts:['Вырастет','Снизится','Не изменится','Станет равна нулю'],a:0,hint:'При эластичном спросе объём продаж растёт сильнее, чем падает цена.',exp:'Продажи растут быстрее, чем снижается цена, поэтому выручка увеличивается.'}]}
+];
+var TOPICS=['Математический анализ','Экономическая теория','Базы данных'];
+var TAIL_TXT=['Отступил','Далеко','Слышны шаги','В коридоре','За спиной','Догнал'];
+var TOTAL=1800;
+
+/* ===== Состояние ===== */
+var S={screen:'title',soft:false,speed:1,sound:true,room:0,qi:0,roomDone:false,time:TOTAL,creep:0,san:100,tail:1,hints:2,hintsUsed:0,ans:[],seen:{},cp:null,q:null};
+
+/* ===== Звук ===== */
+var ac=null,master=null,lastBeat=0;
+function ensureAudio(){
+  if(!S.sound)return;
+  try{
+    if(!ac){
+      ac=new (window.AudioContext||window.webkitAudioContext)();
+      master=ac.createGain();master.gain.value=.55;master.connect(ac.destination);
+      var lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=170;
+      var g=ac.createGain();g.gain.value=.07;lp.connect(g);g.connect(master);
+      [48,48.8,72.4].forEach(function(f){var o=ac.createOscillator();o.type='sawtooth';o.frequency.value=f;o.connect(lp);o.start();});
+    }
+    if(ac.state==='suspended')ac.resume();
+  }catch(e){}
+}
+function tone(f,d,type,vol,t0,sweep){
+  if(!ac||!S.sound)return;
+  try{
+    var t=ac.currentTime+(t0||0),o=ac.createOscillator(),g=ac.createGain();
+    o.type=type||'sine';o.frequency.setValueAtTime(f,t);
+    if(sweep)o.frequency.exponentialRampToValueAtTime(sweep,t+d);
+    g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(vol||.2,t+.02);g.gain.exponentialRampToValueAtTime(0.0001,t+d);
+    o.connect(g);g.connect(master);o.start(t);o.stop(t+d+.05);
+  }catch(e){}
+}
+function noise(d,vol){
+  if(!ac||!S.sound)return;
+  try{
+    var n=Math.floor(ac.sampleRate*d),b=ac.createBuffer(1,n,ac.sampleRate),c=b.getChannelData(0);
+    for(var i=0;i<n;i++)c[i]=(Math.random()*2-1)*(1-i/n);
+    var s=ac.createBufferSource(),g=ac.createGain();s.buffer=b;g.gain.value=vol;s.connect(g);g.connect(master);s.start();
+  }catch(e){}
+}
+function sndOk(){tone(660,.35,'sine',.18);tone(880,.5,'sine',.16,.12);}
+function sndBad(){noise(.4,.35);tone(90,.7,'sawtooth',.25,0,35);}
+function sndSting(){noise(.9,.6);tone(70,1.1,'sawtooth',.4,0,28);tone(1400,.5,'square',.08,0,300);}
+function sndClick(){tone(420,.08,'triangle',.1);}
+function beat(){tone(52,.18,'sine',.6);tone(48,.2,'sine',.5,.2);}
+setInterval(function(){
+  if(S.screen!=='play'||!ac||!S.sound||S.soft)return;
+  var per=[0,0,2600,1800,1200,800][S.tail];if(!per)return;
+  var now=Date.now();if(now-lastBeat>per){lastBeat=now;beat();}
+},250);
+
+/* ===== Экраны ===== */
+var SCREENS=['title','intro','game','exit','report'];
+function show(name){
+  SCREENS.forEach(function(n){$('#'+n).hidden=(n!==name);});
+  S.screen=(name==='game')?'play':name;
+  window.scrollTo(0,0);
+}
+function fmt(t){t=Math.max(0,Math.ceil(t));var m=Math.floor(t/60),s=t%60;return (m<10?'0':'')+m+':'+(s<10?'0':'')+s;}
+
+/* ===== HUD ===== */
+function updateHud(){
+  $('#clock').textContent=fmt(S.time);
+  $('#clock').classList.toggle('low',S.time<300);
+  var san=Math.max(0,Math.min(100,S.san));
+  var bar=$('#sanBar');bar.style.width=san+'%';
+  bar.style.background=san>60?'var(--ok)':san>30?'var(--warn)':'var(--blood)';
+  $('#sanTxt').textContent=S.soft?'Мягкий режим':(san>60?'Спокоен':san>30?'На взводе':'На грани');
+  var pips=document.querySelectorAll('#pips i');
+  pips.forEach(function(p,i){p.classList.toggle('on',!S.soft&&i<S.tail);p.classList.toggle('hot',i>=2);});
+  $('#tailTxt').textContent=S.soft?'Отключён':TAIL_TXT[Math.min(5,S.tail)];
+  $('#hintCnt').textContent=S.hints;
+  var sc=$('#scene'),stage=S.soft?0:Math.min(5,S.tail);
+  sc.style.setProperty('--fear',(stage/5).toFixed(2));
+  sc.classList.toggle('hot',stage>=3);
+  sc.classList.toggle('low',san<=30);
+  var t=$('#tail');t.setAttribute('class','tail'+(stage>=2?' s'+stage:''));
+}
+function say(txt){
+  var c=$('#caption');c.textContent=txt;c.style.animation='none';void c.offsetWidth;c.style.animation='fadein .6s both';
+}
+function hit(){
+  var sc=$('#scene');sc.classList.remove('hit');void sc.offsetWidth;sc.classList.add('hit');
+}
+
+/* ===== Комнаты ===== */
+function saveCP(){S.cp={time:S.time,san:S.san,tail:S.tail,hints:S.hints,hintsUsed:S.hintsUsed,ans:S.ans.slice()};}
+function enterRoom(i){
+  S.room=i;S.qi=0;S.roomDone=false;S.seen={};saveCP();
+  var R=ROOMS[i];
+  show('game');
+  $('#roomSub').textContent=R.sub;$('#roomName').textContent=R.name;
+  var sc=$('#scene');sc.style.setProperty('--ar',R.ar);
+  document.documentElement.style.setProperty('--ar',R.ar);
+  var im=$('#bgimg');im.src=R.img;im.alt=R.name+': тёмное помещение';
+  $('#caption').style.maxWidth='';
+  renderSpots();
+  $('#btnNext').hidden=true;
+  $('#progress').textContent=(i===0?'Пролог':'Комната '+i+' из 4')+' · вопросов решено: 0 из '+R.questions.length;
+  say(R.intro);
+  updateHud();
+}
+function renderSpots(){
+  var L=$('#hsLayer');L.replaceChildren();
+  var R=ROOMS[S.room];
+  R.spots.forEach(function(sp){
+    var cls='hs '+sp.type+(S.seen[sp.id]?' seen':'')+((sp.type==='lock'&&S.roomDone)?' done':'');
+    var b=el('button',{class:cls,id:'hs-'+sp.id,'aria-label':sp.label,style:'left:'+sp.x+'%;top:'+sp.y+'%',onclick:function(){spot(sp);}},el('span',{class:'tip',text:sp.label}));
+    L.append(b);
+  });
+}
+function spot(sp){
+  ensureAudio();sndClick();
+  if(sp.type==='lock'){
+    if(S.roomDone){say('Замок уже открыт. Можно идти дальше.');return;}
+    openQuestion();return;
+  }
+  if(sp.type==='hint'){
+    if(S.seen[sp.id]){say('Здесь больше ничего нет.');return;}
+    S.hints++;S.seen[sp.id]=1;say(sp.text);
+  }else if(sp.type==='scare'){
+    say(sp.text);
+    if(!S.seen[sp.id]){S.seen[sp.id]=1;if(!S.soft){S.san=Math.max(1,S.san-8);}sndSting();hit();}
+  }else{
+    S.seen[sp.id]=1;say(sp.text);
+  }
+  renderSpots();updateHud();
+}
+
+/* ===== Вопросы ===== */
+function openQuestion(){
+  var R=ROOMS[S.room],q=R.questions[S.qi];if(!q)return;
+  S.q={q:q,used:false,answered:false,hintBtnOff:false};
+  $('#qtopic').textContent=q.topic;
+  $('#qnum').textContent=q.tutorial?'Обучающий вопрос':'Вопрос '+(S.qi+1)+' из '+R.questions.length;
+  $('#qtext').textContent=q.q;
+  $('#qhint').hidden=true;$('#qres').replaceChildren();$('#qnext').hidden=true;
+  var hb=$('#qhintBtn');hb.hidden=false;hb.disabled=S.hints<1;hb.textContent='Подсказка ('+S.hints+')';
+  var body=$('#qbody');body.replaceChildren();body.classList.remove('locked');
+  if(q.t==='choice')buildChoice(body,q);
+  if(q.t==='code')buildCode(body,q);
+  if(q.t==='err')buildErr(body,q);
+  if(q.t==='order')buildOrder(body,q);
+  $('#qdlg').hidden=false;
+  var f=body.querySelector('button');if(f)f.focus();
+}
+function buildChoice(body,q){
+  var order=shuffle(q.opts.map(function(_,i){return i;}));
+  var wrap=el('div',{class:'choices'});
+  order.forEach(function(idx,n){
+    wrap.append(el('button',{class:'opt','data-i':idx,onclick:function(e){
+      if(S.q.answered)return;
+      var ok=idx===q.a;
+      wrap.querySelectorAll('.opt').forEach(function(b){
+        var bi=+b.getAttribute('data-i');
+        if(bi===q.a)b.classList.add('right');else if(bi===idx)b.classList.add('wrong');
+      });
+      finish(ok);
+    }},el('b',{text:'ABCD'[n]}),el('span',{text:q.opts[idx]})));
+  });
+  body.append(wrap);S.q.wrap=wrap;
+}
+function buildCode(body,q){
+  var buf='';
+  var disp=el('div',{class:'display','aria-live':'polite',text:'_'});
+  function upd(){disp.textContent=buf||'_';}
+  var pad=el('div',{class:'pad'});
+  '123456789'.split('').forEach(function(d){pad.append(el('button',{text:d,onclick:function(){if(!S.q.answered&&buf.length<4){buf+=d;sndClick();upd();}}}));});
+  pad.append(el('button',{text:'⌫','aria-label':'Стереть',onclick:function(){if(!S.q.answered){buf=buf.slice(0,-1);upd();}}}));
+  pad.append(el('button',{text:'0',onclick:function(){if(!S.q.answered&&buf.length<4){buf+='0';sndClick();upd();}}}));
+  pad.append(el('button',{class:'ok',text:'OK',onclick:function(){
+    if(S.q.answered||!buf)return;
+    var ok=buf===q.a;disp.style.color=ok?'var(--ok)':'var(--blood)';finish(ok);
+  }}));
+  body.append(el('div',{class:'codewrap'},disp,pad));
+}
+function buildErr(body,q){
+  var box=el('div',{class:'sqlbox'});
+  q.lines.forEach(function(ln,i){
+    box.append(el('button',{text:ln,onclick:function(e){
+      if(S.q.answered)return;
+      var ok=i===q.a;
+      box.children[q.a].style.borderColor='var(--ok)';
+      if(!ok)e.currentTarget.style.borderColor='var(--blood)';
+      finish(ok);
+    }}));
+  });
+  body.append(box);
+}
+function buildOrder(body,q){
+  var chosen=[],pool=shuffle(q.items);
+  if(pool.join()===q.items.join())pool=pool.reverse();
+  var seq=el('div',{class:'seq','aria-live':'polite'});
+  var chips=el('div',{class:'chips'});
+  var reset=el('button',{class:'btn ghost',text:'Сбросить',onclick:function(){
+    if(S.q.answered)return;chosen=[];seq.replaceChildren();chips.querySelectorAll('button').forEach(function(b){b.hidden=false;});
+  }});
+  pool.forEach(function(t){
+    chips.append(el('button',{text:t,onclick:function(e){
+      if(S.q.answered)return;
+      chosen.push(t);e.currentTarget.hidden=true;sndClick();
+      seq.append(el('span',{text:chosen.length+'. '+t}));
+      if(chosen.length===q.items.length){
+        var ok=chosen.join('|')===q.items.join('|');
+        seq.style.borderColor=ok?'var(--ok)':'var(--blood)';finish(ok);
+      }
+    }}));
+  });
+  body.append(el('p',{text:'Нажимай этапы в нужном порядке.',style:'margin:0 0 8px;color:var(--muted);font-size:16px'}),seq,el('div',{style:'height:10px'}),chips,el('div',{style:'height:10px'}),reset);
+}
+function useHint(){
+  var Q=S.q;if(!Q||Q.used||Q.answered||S.hints<1)return;
+  S.hints--;S.hintsUsed++;Q.used=true;
+  var h=$('#qhint');h.hidden=false;h.textContent='Подсказка: '+Q.q.hint;
+  if(Q.q.t==='choice'){
+    var wrong=[].slice.call(Q.wrap.querySelectorAll('.opt')).filter(function(b){return +b.getAttribute('data-i')!==Q.q.a;});
+    shuffle(wrong).slice(0,2).forEach(function(b){b.hidden=true;});
+  }
+  $('#qhintBtn').disabled=true;$('#qhintBtn').textContent='Подсказка ('+S.hints+')';
+  updateHud();
+}
+function finish(ok){
+  var Q=S.q;Q.answered=true;
+  $('#qbody').classList.add('locked');
+  $('#qhintBtn').hidden=true;
+  var q=Q.q;
+  if(!q.tutorial){
+    S.ans.push({topic:q.topic,ok:ok});
+    if(ok){S.tail=Math.max(0,S.tail-1);S.san=Math.min(100,S.san+10);}
+    else if(!S.soft){S.tail=Math.min(5,S.tail+1);S.san=Math.max(0,S.san-15);}
+  }
+  if(ok){sndOk();}else{sndBad();hit();}
+  var msg=ok?(q.tutorial?'Замок открыт':'Верно'):'Неверно';
+  var sub=ok?(q.tutorial?'':(S.soft?'':'Хвост отступает.')):(q.tutorial?'':(S.soft?'':'Хвост подходит ближе.'));
+  $('#qres').replaceChildren(el('div',{class:'result '+(ok?'good':'bad')},el('strong',{text:msg+(sub?'. '+sub:'')}),el('p',{text:q.exp})));
+  var n=$('#qnext');n.hidden=false;
+  n.textContent=(S.qi+1>=ROOMS[S.room].questions.length)?'Открыть замок':'Следующий вопрос';
+  n.focus();
+  updateHud();
+}
+function nextQuestion(){
+  $('#qdlg').hidden=true;
+  var reason=failReason();
+  if(reason){caught(reason);return;}
+  S.qi++;
+  var R=ROOMS[S.room];
+  $('#progress').textContent=(S.room===0?'Пролог':'Комната '+S.room+' из 4')+' · вопросов решено: '+Math.min(S.qi,R.questions.length)+' из '+R.questions.length;
+  if(S.qi>=R.questions.length){
+    S.roomDone=true;renderSpots();
+    say('Замок щёлкает. Дверь открыта. Можно идти дальше.');
+    var b=$('#btnNext');b.textContent=R.next;b.hidden=false;b.focus();
+  }else{
+    say('Верно или нет, замок держится. Нажми на него снова, чтобы открыть следующий вопрос.');
+    var lk=$('#hs-lock');if(lk)lk.focus();
+  }
+  updateHud();
+}
+function failReason(){
+  if(S.soft){return S.time<=0?'Рассвет настал, а выход так и не открылся.':'';}
+  if(S.tail>=5)return 'Хвост стоит за спиной. Слишком много ошибок подряд.';
+  if(S.san<=0)return 'Ты потерял рассудок. Стены сомкнулись.';
+  return '';
+}
+
+/* ===== Поражение ===== */
+function caught(reason){
+  S.screen='caught';sndSting();
+  $('#caughtWhy').textContent=reason+' Ты очнулся в начале этой комнаты.';
+  $('#caught').hidden=false;$('#btnRetry').focus();
+}
+function retry(){
+  var cp=S.cp;
+  S.time=cp.time;S.san=Math.max(cp.san,60);S.tail=S.soft?0:2;S.hints=cp.hints;S.hintsUsed=cp.hintsUsed;S.ans=cp.ans.slice();S.creep=0;
+  $('#caught').hidden=true;
+  enterRoom(S.room);
+}
+
+/* ===== Таймер ===== */
+setInterval(function(){
+  if(S.screen!=='play')return;
+  S.time-=S.speed;S.creep+=S.speed;
+  if(!S.soft&&S.creep>=120){
+    S.creep=0;
+    if(S.tail<3&&$('#qdlg').hidden){S.tail++;say('Шаги стали ближе.');}
+  }
+  updateHud();
+  if(S.time<=0){S.time=0;updateHud();$('#qdlg').hidden=true;caught('Рассвет настал, а выход так и не открылся.');}
+},1000);
+
+/* ===== Финал ===== */
+function report(){
+  show('report');
+  var rows=$('#repBody');rows.replaceChildren();
+  var good=0,total=0;
+  TOPICS.forEach(function(t){
+    var a=S.ans.filter(function(x){return x.topic===t;});
+    var ok=a.filter(function(x){return x.ok;}).length;
+    good+=ok;total+=a.length;
+    var p=a.length?ok/a.length:0;
+    var st=p>=1?['Освоено','ok']:p>=.75?['Повторить','mid']:['Слабая тема','bad'];
+    rows.append(el('tr',{},el('td',{text:t}),el('td',{text:ok+' из '+a.length}),el('td',{class:'st '+st[1],text:st[0]})));
+  });
+  var used=Math.round(TOTAL-S.time);
+  $('#repTitle').textContent=good>=10?'Сессия сдана':good>=7?'Почти готов':'Нужно повторить';
+  $('#repText').textContent='Правильных ответов: '+good+' из '+total+'. Игра запомнила, где ты ошибался, и вернёт эти вопросы в следующей партии.';
+  $('#repStats').replaceChildren(
+    el('span',{},'Время: ',el('b',{text:fmt(used)})),
+    el('span',{},'Подсказок использовано: ',el('b',{text:String(S.hintsUsed)})),
+    el('span',{},'Режим: ',el('b',{text:S.soft?'мягкий':'обычный'})));
+  var weak=TOPICS.filter(function(t){var a=S.ans.filter(function(x){return x.topic===t;});return a.length&&a.filter(function(x){return x.ok;}).length<a.length;});
+  $('#repAdvice').textContent=weak.length?'Что повторить перед экзаменом: '+weak.join(', ')+'.':'Слабых тем нет. Можно идти на экзамен.';
+}
+
+/* ===== Старт ===== */
+function newGame(){
+  S.soft=$('#optSoft').checked;S.speed=$('#optDemo').checked?10:1;S.sound=$('#optSound').checked;
+  S.time=TOTAL;S.creep=0;S.san=100;S.tail=S.soft?0:1;S.hints=2;S.hintsUsed=0;S.ans=[];
+  ensureAudio();
+  $('#muteBtn').textContent='Звук: '+(S.sound?'вкл':'выкл');$('#muteBtn').setAttribute('aria-pressed',String(!S.sound));
+  show('intro');
+}
+$('#btnStart').addEventListener('click',newGame);
+$('#btnLight').addEventListener('click',function(){ensureAudio();enterRoom(0);});
+$('#btnNext').addEventListener('click',function(){
+  sndClick();
+  if(S.room>=ROOMS.length-1){show('exit');return;}
+  enterRoom(S.room+1);
+});
+$('#btnLeave').addEventListener('click',function(){sndOk();report();});
+$('#btnAgain').addEventListener('click',newGame);
+$('#btnHome').addEventListener('click',function(){show('title');});
+$('#btnRetry').addEventListener('click',retry);
+$('#qhintBtn').addEventListener('click',useHint);
+$('#qnext').addEventListener('click',nextQuestion);
+$('#muteBtn').addEventListener('click',function(){
+  S.sound=!S.sound;
+  if(master)master.gain.value=S.sound?.55:0;
+  if(S.sound)ensureAudio();
+  this.textContent='Звук: '+(S.sound?'вкл':'выкл');this.setAttribute('aria-pressed',String(!S.sound));
+});
+document.addEventListener('visibilitychange',function(){try{if(ac){document.hidden?ac.suspend():(S.sound&&ac.resume());}}catch(e){}});
+show('title');
+})();
+</script>
+
+</body></html>
